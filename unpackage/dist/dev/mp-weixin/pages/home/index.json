@@ -1,0 +1,8 @@
+{
+  "navigationBarTitleText": "饶旅潮风",
+  "navigationBarBackgroundColor": "#ffffff",
+  "backgroundColor": "#F5F6F8",
+  "backgroundTextStyle": "dark",
+  "enablePullDownRefresh": true,
+  "usingComponents": {}
+}

@@ -1,0 +1,67 @@
+{
+  "pages": [
+    "pages/home/index",
+    "pages/attractions/list",
+    "pages/attractions/detail",
+    "pages/attractions/ticket",
+    "pages/attractions/order",
+    "pages/bookings/index",
+    "pages/community/index",
+    "pages/community/post",
+    "pages/community/detail",
+    "pages/profile/index",
+    "pages/profile/login",
+    "pages/profile/orders",
+    "pages/profile/orderDetail",
+    "pages/profile/favorites",
+    "pages/community/myGuides",
+    "pages/profile/settings",
+    "pages/ai/index"
+  ],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "饶旅潮风",
+    "navigationBarBackgroundColor": "#ffffff",
+    "backgroundColor": "#F5F6F8",
+    "backgroundTextStyle": "dark"
+  },
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#FF9800",
+    "backgroundColor": "#FFFFFF",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/home/index",
+        "text": "首页",
+        "iconPath": "static/tab-home1.png",
+        "selectedIconPath": "static/tab-home-active.png"
+      },
+      {
+        "pagePath": "pages/bookings/index",
+        "text": "出行",
+        "iconPath": "static/tab-booking1.png",
+        "selectedIconPath": "static/tab-home-active.png"
+      },
+      {
+        "pagePath": "pages/community/index",
+        "text": "游记",
+        "iconPath": "static/tab-community1.png",
+        "selectedIconPath": "static/tab-home-active.png"
+      },
+      {
+        "pagePath": "pages/profile/index",
+        "text": "我的",
+        "iconPath": "static/tab-profile1.png",
+        "selectedIconPath": "static/tab-home-active.png"
+      },
+      {
+        "pagePath": "pages/ai/index",
+        "text": "AI",
+        "iconPath": "static/tab-ai1.png",
+        "selectedIconPath": "static/tab-home-active.png"
+      }
+    ]
+  },
+  "usingComponents": {}
+}

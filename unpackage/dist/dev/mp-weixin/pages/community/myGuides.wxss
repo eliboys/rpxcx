@@ -1,0 +1,286 @@
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.container.data-v-c8595524 {
+  min-height: 100vh;
+  background-color: #f8f9fa;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 顶部导航栏 - 更紧凑 */
+.page-header.data-v-c8595524 {
+  padding: 20rpx 24rpx;
+  background-color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-shrink: 0;
+  border-bottom: 1rpx solid #f0f0f0;
+}
+.page-header .header-left.data-v-c8595524 {
+  display: flex;
+  align-items: baseline;
+  gap: 16rpx;
+}
+.page-header .header-left .header-title.data-v-c8595524 {
+  font-size: 34rpx;
+  font-weight: 600;
+  color: #2c3e50;
+}
+.page-header .header-left .header-count.data-v-c8595524 {
+  font-size: 24rpx;
+  color: #95a5a6;
+  background: #f0f2f4;
+  padding: 4rpx 12rpx;
+  border-radius: 24rpx;
+}
+.page-header .publish-mini-btn.data-v-c8595524 {
+  font-size: 24rpx;
+  height: 56rpx;
+  line-height: 56rpx;
+  padding: 0 24rpx;
+  background: linear-gradient(135deg, #00bcd4, #0097a7);
+  color: #fff;
+  border-radius: 28rpx;
+  border: none;
+  margin: 0;
+}
+.page-header .publish-mini-btn.data-v-c8595524::after {
+  display: none;
+}
+
+/* 列表容器 */
+.list-container.data-v-c8595524 {
+  flex: 1;
+  height: calc(100vh - 98rpx);
+  width: 100%;
+}
+
+/* 空状态 */
+.empty-state.data-v-c8595524 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding-top: 200rpx;
+}
+.empty-state .empty-image.data-v-c8595524 {
+  width: 240rpx;
+  height: 240rpx;
+  margin-bottom: 24rpx;
+  opacity: 0.7;
+}
+.empty-state .empty-text.data-v-c8595524 {
+  font-size: 28rpx;
+  color: #95a5a6;
+  margin-bottom: 32rpx;
+}
+.empty-state .publish-btn.data-v-c8595524 {
+  background: linear-gradient(135deg, #00bcd4, #0097a7);
+  color: #fff;
+  border-radius: 40rpx;
+  font-size: 28rpx;
+  padding: 16rpx 48rpx;
+  border: none;
+}
+.empty-state .publish-btn.data-v-c8595524::after {
+  display: none;
+}
+
+/* 列表 - 更紧凑 */
+.guide-list.data-v-c8595524 {
+  display: flex;
+  flex-direction: column;
+  gap: 16rpx;
+  padding: 16rpx;
+}
+
+/* 卡片 - 缩小整体尺寸 */
+.guide-card.data-v-c8595524 {
+  background-color: #fff;
+  border-radius: 16rpx;
+  overflow: hidden;
+  box-shadow: 0 2rpx 8rpx rgba(0, 0, 0, 0.03);
+  border: 1rpx solid #f0f0f0;
+}
+.card-wrapper.data-v-c8595524 {
+  display: flex;
+  padding: 16rpx;
+  gap: 16rpx;
+}
+
+/* 左侧封面 - 缩小尺寸 */
+.card-cover.data-v-c8595524 {
+  position: relative;
+  width: 160rpx;
+  height: 160rpx;
+  flex-shrink: 0;
+  border-radius: 12rpx;
+  overflow: hidden;
+}
+.card-cover .cover-img.data-v-c8595524 {
+  width: 100%;
+  height: 100%;
+  background-color: #f5f5f5;
+}
+.card-cover .status-tag.data-v-c8595524 {
+  position: absolute;
+  top: 6rpx;
+  left: 6rpx;
+  padding: 2rpx 10rpx;
+  border-radius: 16rpx;
+  font-size: 18rpx;
+  font-weight: 500;
+  color: #fff;
+  -webkit-backdrop-filter: blur(2px);
+          backdrop-filter: blur(2px);
+  line-height: 1.4;
+}
+.card-cover .status-tag.status-pending.data-v-c8595524 {
+  background-color: rgba(255, 193, 7, 0.9);
+}
+.card-cover .status-tag.status-approved.data-v-c8595524 {
+  background-color: rgba(76, 175, 80, 0.9);
+}
+.card-cover .status-tag.status-rejected.data-v-c8595524 {
+  background-color: rgba(244, 67, 54, 0.9);
+}
+
+/* 右侧内容 - 更紧凑 */
+.card-content.data-v-c8595524 {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.card-content .content-header.data-v-c8595524 {
+  margin-bottom: 6rpx;
+}
+.card-content .card-title.data-v-c8595524 {
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #2c3e50;
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  line-height: 1.4;
+}
+.card-content .card-desc.data-v-c8595524 {
+  font-size: 22rpx;
+  color: #7f8c8d;
+  line-height: 1.4;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin-bottom: 8rpx;
+}
+.card-content .card-footer.data-v-c8595524 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.card-content .card-meta.data-v-c8595524 {
+  display: flex;
+  align-items: center;
+  gap: 16rpx;
+  font-size: 20rpx;
+  color: #95a5a6;
+}
+.card-content .card-meta .meta-item.data-v-c8595524 {
+  display: flex;
+  align-items: center;
+}
+.card-content .card-meta .meta-item .meta-icon.data-v-c8595524 {
+  font-size: 22rpx;
+  margin-right: 4rpx;
+}
+.card-content .card-meta .meta-item .meta-num.data-v-c8595524 {
+  font-size: 20rpx;
+}
+.card-content .card-meta .meta-time.data-v-c8595524 {
+  font-size: 20rpx;
+  color: #bdc3c7;
+}
+.card-content .card-actions.data-v-c8595524 {
+  display: flex;
+  gap: 8rpx;
+}
+.card-content .card-actions .action-btn.data-v-c8595524 {
+  font-size: 20rpx;
+  height: 44rpx;
+  line-height: 44rpx;
+  padding: 0 16rpx;
+  border-radius: 22rpx;
+  margin: 0;
+  border-width: 1rpx;
+}
+.card-content .card-actions .action-btn.delete-btn.data-v-c8595524 {
+  color: #ff6b6b;
+  border-color: #ff6b6b;
+  background: #fff;
+}
+.card-content .card-actions .action-btn.edit-btn.data-v-c8595524 {
+  color: #00bcd4;
+  border-color: #00bcd4;
+  background: #fff;
+}
+.card-content .card-actions .action-btn.data-v-c8595524::after {
+  display: none;
+}
+
+/* 审核意见 - 更紧凑 */
+.audit-remark.data-v-c8595524 {
+  background-color: #fff1f0;
+  padding: 10rpx 16rpx;
+  border-top: 1rpx solid #ffe6e6;
+  display: flex;
+  align-items: center;
+  gap: 8rpx;
+}
+.audit-remark .remark-icon.data-v-c8595524 {
+  font-size: 24rpx;
+}
+.audit-remark .remark-text.data-v-c8595524 {
+  flex: 1;
+  color: #ff6b6b;
+  font-size: 22rpx;
+  line-height: 1.4;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* 底部提示 */
+.no-more-tip.data-v-c8595524 {
+  text-align: center;
+  padding: 30rpx 0 40rpx;
+}
+.no-more-tip .no-more-text.data-v-c8595524 {
+  font-size: 24rpx;
+  color: #bdc3c7;
+}

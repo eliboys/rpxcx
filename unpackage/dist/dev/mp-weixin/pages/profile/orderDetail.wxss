@@ -1,0 +1,184 @@
+
+.detail-container.data-v-765edb6f {
+  min-height: 100vh;
+  background-color: #f5f5f5;
+  padding-bottom: 120rpx;
+}
+
+/* 状态卡片 */
+.status-section.data-v-765edb6f {
+  padding: 30rpx;
+}
+.status-card.data-v-765edb6f {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40rpx;
+  border-radius: 16rpx;
+  margin-bottom: 20rpx;
+}
+.status-icon.data-v-765edb6f {
+  font-size: 60rpx;
+  margin-right: 20rpx;
+}
+.status-text.data-v-765edb6f {
+  font-size: 32rpx;
+  font-weight: bold;
+}
+.status-card.status-unpaid.data-v-765edb6f {
+  background-color: #fff3e0;
+  color: #ff9800;
+}
+.status-card.status-toUse.data-v-765edb6f {
+  background-color: #e3f2fd;
+  color: #00bcd4;
+}
+.status-card.status-used.data-v-765edb6f,
+.status-card.status-completed.data-v-765edb6f {
+  background-color: #e8f5e9;
+  color: #4caf50;
+}
+.status-card.status-refunded.data-v-765edb6f {
+  background-color: #ffebee;
+  color: #ff5722;
+}
+.status-card.status-cancelled.data-v-765edb6f {
+  background-color: #f5f5f5;
+  color: #9e9e9e;
+}
+
+/* 信息卡片 */
+.info-section.data-v-765edb6f,
+.attraction-section.data-v-765edb6f,
+.ticket-section.data-v-765edb6f,
+.visitor-section.data-v-765edb6f {
+  background-color: #ffffff;
+  padding: 30rpx;
+  margin: 20rpx;
+  border-radius: 16rpx;
+}
+.section-title.data-v-765edb6f {
+  font-size: 30rpx;
+  font-weight: bold;
+  color: #333333;
+  margin-bottom: 20rpx;
+  padding-bottom: 15rpx;
+  border-bottom: 2rpx solid #00bcd4;
+}
+.info-card.data-v-765edb6f,
+.attraction-card.data-v-765edb6f,
+.ticket-card.data-v-765edb6f,
+.visitor-card.data-v-765edb6f {
+  padding: 0 20rpx;
+}
+.info-row.data-v-765edb6f,
+.ticket-row.data-v-765edb6f,
+.visitor-row.data-v-765edb6f {
+  display: flex;
+  padding: 15rpx 0;
+  border-bottom: 1rpx solid #f5f5f5;
+}
+.info-row.data-v-765edb6f:last-child,
+.ticket-row.data-v-765edb6f:last-child,
+.visitor-row.data-v-765edb6f:last-child {
+  border-bottom: none;
+}
+.label.data-v-765edb6f {
+  font-size: 26rpx;
+  color: #666666;
+  width: 180rpx;
+  flex-shrink: 0;
+}
+.value.data-v-765edb6f {
+  flex: 1;
+  font-size: 26rpx;
+  color: #333333;
+}
+.price.data-v-765edb6f {
+  font-weight: bold;
+}
+.ticket-row.total.data-v-765edb6f {
+  padding-top: 20rpx;
+  margin-top: 10rpx;
+  border-top: 2rpx solid #00bcd4;
+  border-bottom: none;
+}
+.attraction-image.data-v-765edb6f {
+  width: 100%;
+  height: 300rpx;
+  border-radius: 12rpx;
+  margin-bottom: 20rpx;
+}
+.name.data-v-765edb6f {
+  font-size: 30rpx;
+  color: #333333;
+  font-weight: bold;
+  margin-bottom: 10rpx;
+}
+.desc.data-v-765edb6f,
+.address.data-v-765edb6f {
+  font-size: 26rpx;
+  color: #666666;
+  line-height: 1.6;
+  margin-bottom: 10rpx;
+}
+
+/* 底部操作 */
+.bottom-section.data-v-765edb6f {
+  padding: 30rpx;
+  display: flex;
+  gap: 20rpx;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: #ffffff;
+  box-shadow: 0 -2rpx 10rpx rgba(0,0,0,0.05);
+  z-index: 100;
+}
+.btn.data-v-765edb6f {
+  flex: 1;
+  padding: 28rpx 0;
+  height: 90rpx;
+  line-height: 90rpx;
+  border-radius: 12rpx;
+  font-size: 32rpx;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.btn-cancel.data-v-765edb6f {
+  background-color: #f5f5f5;
+  color: #666666;
+  border: 2rpx solid #999999;
+}
+.btn-pay.data-v-765edb6f {
+  background-color: #00bcd4;
+  color: #ffffff;
+}
+
+/* 新增：退款按钮样式 */
+.btn-refund.data-v-765edb6f {
+  background-color: #fff3e0;
+  color: #ff5722;
+  border: 2rpx solid #ff5722;
+}
+
+/* 新增：禁用按钮样式 */
+.btn-disabled.data-v-765edb6f {
+  background-color: #f5f5f5;
+  color: #cccccc;
+  border: none;
+}
+
+/* 提示 */
+.tip-section.data-v-765edb6f {
+  text-align: center;
+  padding: 30rpx;
+  margin-bottom: 100rpx; /* 给底部留空间 */
+}
+.tip-text.data-v-765edb6f {
+  font-size: 28rpx;
+  color: #999999;
+}

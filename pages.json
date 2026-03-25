@@ -1,0 +1,195 @@
+{
+  "pages": [
+    {
+      "path": "pages/home/index",
+      "style": {
+        "navigationBarTitleText": "饶旅潮风",
+        "navigationBarBackgroundColor": "#ffffff",
+		"backgroundColor": "#F5F6F8", 
+		"backgroundTextStyle": "dark",
+		"enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/attractions/list",
+      "style": {
+        "navigationBarTitleText": "景点列表",
+        "navigationBarBackgroundColor": "#ffffff",
+		"backgroundColor": "#F5F6F8" 
+      }
+    },
+    {
+      "path": "pages/attractions/detail",
+      "style": {
+        "navigationBarTitleText": "景点详情",
+        "navigationBarBackgroundColor": "#ffffff",
+		"backgroundColor": "#F5F6F8" 
+      }
+    },
+    {
+      "path": "pages/attractions/ticket",
+      "style": {
+        "navigationBarTitleText": "门票选择",
+        "navigationBarBackgroundColor": "#ffffff",
+		"backgroundColor": "#F5F6F8" 
+      }
+    },
+    {
+      "path": "pages/attractions/order",
+      "style": {
+        "navigationBarTitleText": "订单确认",
+        "navigationBarBackgroundColor": "#ffffff",
+		"backgroundColor": "#F5F6F8" 
+      }
+    },
+    {
+      "path": "pages/bookings/index",
+      "style": {
+        "navigationBarTitleText": "出行预订",
+        "navigationBarBackgroundColor": "#ffffff",
+		"backgroundColor": "#F5F6F8" 
+      }
+    },
+    {
+      "path": "pages/community/index",
+      "style": {
+        "navigationBarTitleText": "游记",
+        "navigationBarBackgroundColor": "#ffffff",
+		"backgroundColor": "#F5F6F8" 
+      }
+    },
+    {
+      "path": "pages/community/post",
+      "style": {
+        "navigationBarTitleText": "发布游记",
+        "navigationBarBackgroundColor": "#ffffff"
+		
+      }
+    },
+    {
+      "path": "pages/community/detail",
+      "style": {
+        "navigationBarTitleText": "游记详情",
+        "navigationBarBackgroundColor": "#ffffff",
+		"backgroundColor": "#F5F6F8" 
+      }
+    },
+    {
+      "path": "pages/profile/index",
+      "style": {
+        "navigationBarTitleText": "个人中心",
+        "navigationBarBackgroundColor": "#ffffff",
+		"backgroundColor": "#F5F6F8" 
+      }
+    },
+    {
+      "path": "pages/profile/login",
+      "style": {
+        "navigationBarTitleText": "登录",
+        "navigationBarBackgroundColor": "#ffffff",
+		"backgroundColor": "#F5F6F8" 
+      }
+    },
+    {
+      "path": "pages/profile/orders",
+      "style": {
+        "navigationBarTitleText": "我的订单",
+        "navigationBarBackgroundColor": "#ffffff",
+		"backgroundColor": "#F5F6F8" 
+      }
+    },
+    {
+      "path": "pages/profile/orderDetail",
+      "style": {
+        "navigationBarTitleText": "订单详情",
+        "navigationBarBackgroundColor": "#ffffff",
+		"backgroundColor": "#F5F6F8" 
+      }
+    },
+    {
+      "path": "pages/profile/favorites",
+      "style": {
+        "navigationBarTitleText": "我的收藏",
+        "navigationBarBackgroundColor": "#ffffff",
+		"backgroundColor": "#F5F6F8" 
+      }
+    },
+    {
+      "path": "pages/community/myGuides",
+      "style": {
+        "navigationBarTitleText": "我的游记",
+        "navigationBarBackgroundColor": "#ffffff",
+		"backgroundColor": "#F5F6F8" 
+      }
+    },
+    {
+      "path": "pages/profile/settings",
+      "style": {
+        "navigationBarTitleText": "设置",
+        "navigationBarBackgroundColor": "#ffffff",
+		"backgroundColor": "#F5F6F8" 
+      }
+    },
+    {
+      "path": "pages/ai/index",
+      "style": {
+        "navigationBarTitleText": "",
+        "navigationBarBackgroundColor": "#ffffff",
+		"backgroundColor": "#F5F6F8" 
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+        "navigationBarTitleText": "饶旅潮风",
+        "navigationBarBackgroundColor": "#ffffff",
+        "backgroundColor": "#F5F6F8", 
+        "backgroundTextStyle": "dark",
+        "app-plus": {
+          "titleNView": {
+            "type": "default",
+            "backgroundColor": "#ffffff"
+          }
+        }
+  },
+  "tabBar": {
+	 "color": "#999999",
+	 "height": "50px",
+	"selectedColor": "#FF9800", 
+	"backgroundColor": "#FFFFFF",
+	"borderStyle": "black",      // 顶部边框 (black 表示显示一条细灰线，none 表示无)
+    "list": [
+      {
+        "pagePath": "pages/home/index",
+        "text": "首页",
+        "iconPath": "static/tab-home1.png",
+        "selectedIconPath": "static/tab-home-active.png" 
+      },
+      {
+        "pagePath": "pages/bookings/index",
+        "text": "出行",
+        "iconPath": "static/tab-booking1.png",
+        "selectedIconPath": "static/tab-home-active.png"
+      },
+      {
+        "pagePath": "pages/community/index",
+        "text": "游记",
+        "iconPath": "static/tab-community1.png",
+        "selectedIconPath": "static/tab-home-active.png"
+      },
+      {
+        "pagePath": "pages/profile/index",
+        "text": "我的",
+        "iconPath": "static/tab-profile1.png",
+        "selectedIconPath": "static/tab-home-active.png"
+      },
+      {
+        "pagePath": "pages/ai/index",
+        "text": "AI",
+        "iconPath": "static/tab-ai1.png",
+        "selectedIconPath": "static/tab-home-active.png"
+      }
+    ]
+  },
+  "uniIdRouter": {}
+}

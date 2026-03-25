@@ -1,0 +1,204 @@
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.bookings-container.data-v-47b5154a {
+  min-height: 100vh;
+  background-color: #f7f8fa;
+}
+
+/* --- 头部区域 --- */
+.header-section.data-v-47b5154a {
+  position: relative;
+  height: 340rpx;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.header-section .header-bg.data-v-47b5154a {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  z-index: 1;
+}
+.header-section .header-content.data-v-47b5154a {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: #ffffff;
+}
+.header-section .header-content .header-title.data-v-47b5154a {
+  font-size: 48rpx;
+  font-weight: bold;
+  display: block;
+  margin-bottom: 16rpx;
+}
+.header-section .header-content .header-subtitle.data-v-47b5154a {
+  font-size: 28rpx;
+  opacity: 0.9;
+}
+
+/* --- 列表功能区 (关键修改) --- */
+.list-section.data-v-47b5154a {
+  margin-top: -40rpx;
+  /* 轻微重叠 */
+  position: relative;
+  z-index: 3;
+  padding: 0 30rpx;
+}
+.list-section .section-title.data-v-47b5154a {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20rpx;
+  padding-left: 10rpx;
+}
+.list-section .list-wrapper.data-v-47b5154a {
+  display: flex;
+  flex-direction: column;
+  /* 垂直排列 */
+  gap: 24rpx;
+  /* 卡片间距 */
+}
+.list-section .list-wrapper .list-card.data-v-47b5154a {
+  width: 92%;
+  /* 占满整行，消除右侧空白 */
+  background: #ffffff;
+  border-radius: 16rpx;
+  padding: 30rpx;
+  display: flex;
+  align-items: center;
+  /* 垂直居中 */
+  box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.06);
+  position: relative;
+  overflow: hidden;
+  /* 左侧图标区 */
+  /* 中间文字区 */
+  /* 右侧箭头 */
+}
+.list-section .list-wrapper .list-card-active.data-v-47b5154a {
+  transform: scale(0.98);
+  background-color: #f9f9f9;
+}
+.list-section .list-wrapper .list-card .card-icon-box.data-v-47b5154a {
+  width: 100rpx;
+  height: 100rpx;
+  border-radius: 24rpx;
+  /* 圆角矩形或圆形 */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 24rpx;
+  flex-shrink: 0;
+  /* 防止被压缩 */
+}
+.list-section .list-wrapper .list-card .card-icon-box.blue.data-v-47b5154a {
+  background: rgba(79, 172, 254, 0.15);
+  color: #4facfe;
+}
+.list-section .list-wrapper .list-card .card-icon-box.orange.data-v-47b5154a {
+  background: rgba(255, 152, 0, 0.15);
+  color: #ff9800;
+}
+.list-section .list-wrapper .list-card .card-icon-box.green.data-v-47b5154a {
+  background: rgba(76, 175, 80, 0.15);
+  color: #4caf50;
+}
+.list-section .list-wrapper .list-card .card-icon-box .card-icon.data-v-47b5154a {
+  font-size: 50rpx;
+}
+.list-section .list-wrapper .list-card .card-info.data-v-47b5154a {
+  flex: 1;
+  /* 占据剩余空间 */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.list-section .list-wrapper .list-card .card-info .card-title.data-v-47b5154a {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 8rpx;
+}
+.list-section .list-wrapper .list-card .card-info .card-desc.data-v-47b5154a {
+  font-size: 24rpx;
+  color: #999;
+  line-height: 1.4;
+}
+.list-section .list-wrapper .list-card .card-arrow.data-v-47b5154a {
+  margin-left: 10rpx;
+  color: #ccc;
+}
+.list-section .list-wrapper .list-card .card-arrow .arrow-icon.data-v-47b5154a {
+  font-size: 40rpx;
+  font-weight: bold;
+}
+
+/* --- 小贴士区域 --- */
+.tips-section.data-v-47b5154a {
+  padding: 40rpx 30rpx;
+}
+.tips-section .tips-card.data-v-47b5154a {
+  background: #fff;
+  border-radius: 16rpx;
+  padding: 30rpx;
+  box-shadow: 0 2rpx 8rpx rgba(0, 0, 0, 0.04);
+  border-left: 8rpx solid #ff9800;
+}
+.tips-section .tips-card .tips-header.data-v-47b5154a {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20rpx;
+}
+.tips-section .tips-card .tips-header .tips-icon.data-v-47b5154a {
+  font-size: 32rpx;
+  margin-right: 10rpx;
+}
+.tips-section .tips-card .tips-header .tips-title.data-v-47b5154a {
+  font-size: 28rpx;
+  font-weight: bold;
+  color: #333;
+}
+.tips-section .tips-card .tips-list .tip-row.data-v-47b5154a {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 12rpx;
+}
+.tips-section .tips-card .tips-list .tip-row .dot.data-v-47b5154a {
+  color: #ff9800;
+  margin-right: 12rpx;
+  font-weight: bold;
+  font-size: 28rpx;
+  line-height: 1.5;
+}
+.tips-section .tips-card .tips-list .tip-row .text.data-v-47b5154a {
+  font-size: 26rpx;
+  color: #666;
+  line-height: 1.6;
+  flex: 1;
+}
